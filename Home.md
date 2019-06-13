@@ -1,8 +1,8 @@
 Welcome to the Outreach-Ruby-Gems wiki!
 
-# Locations Used
+# Implementation Locations
 
-Currently, the `outreach_gem` is being used in the following locations:
+Currently, the `outreach_gem` is being used in the following locations, thus before any API breaking changes are made please consult the following locations.
 
 ## Lambda
 
